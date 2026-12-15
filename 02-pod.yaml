@@ -4,10 +4,10 @@ metadata:
   name: nginx
   Namespace: roboshop
 spec: 
-containers:
-- name: nginx
-  image: nginx:1.26
-  ports:
-  - contanerPort: 80
+  containers:
+  - name: nginx
+    image: nginx:1.26
+    ports:
+    - contanerPort: 80
 
   
