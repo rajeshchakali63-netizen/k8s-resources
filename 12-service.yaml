@@ -4,7 +4,7 @@ metadata:
   name: frontend
 spec:
 # this service will go and find the pods with below selectors labels
-  selectors: 
+  selector: 
     project: roboshop
     component: frontend
     version: v1
@@ -29,5 +29,5 @@ spec:
     image: nginx:1.26
     ports:
     - containerPort: 80
-    
+
 
