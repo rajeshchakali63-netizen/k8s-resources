@@ -12,4 +12,5 @@ spec:
   persistentVolumeReclaimPolicy: Retain
   csi:
     driver: efs.csi.aws.com
-    volumeHandle: fs-05e3fbeaeca3534ac # create EFS and give ID here
+    volumeHandle: fs-05e3fbeaeca3534ac # create EFS and give ID 
+    
