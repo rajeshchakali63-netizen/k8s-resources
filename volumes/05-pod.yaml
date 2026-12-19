@@ -6,7 +6,7 @@ metadata:
 spec:
   containers:
   - name: mongodb
-    image: joindevops/mongodb:1.0.0
+    image: rajudocker45/mongodb:1.0.0
     volumeMounts:
     - name: mongodb-data
       mountPath: /data
