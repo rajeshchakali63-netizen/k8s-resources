@@ -12,7 +12,7 @@ spec:
   - key: "gpu"
     operator: "Equal"
     value: "true"
-    # effect: "NoExecute"
-    effect: "NoSchedule"
+    effect: "NoExecute"
+    # effect: "NoSchedule"
   nodeSelector:
     workloads: gpu
